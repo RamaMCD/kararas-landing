@@ -1,0 +1,703 @@
+/* ==========================================================================
+   KARARAS'S Chaska — Stylesheet
+   Premium Modern Kitchenware & Coffee Essentials (Static Nginx Ready)
+   ========================================================================== */
+
+:root {
+  /* Palette */
+  --color-bg: #F7F5F0;          /* Warm Ivory */
+  --color-surface: #EFECE5;     /* Soft Stone */
+  --color-card: #FCFBF8;        /* Crisp Ivory */
+  --color-coffee: #5C4033;      /* Coffee Brown */
+  --color-accent: #8F4A2D;      /* Terracotta */
+  --color-accent-hover: #733920;
+  --color-ink: #171614;         /* Charcoal */
+  --color-ink-muted: #524B45;
+  --color-ink-subtle: #6E665E;
+  --color-border: #DDD6CA;
+  --color-border-strong: #C6BEB1;
+  --color-dark-ink: #F7F5F0;
+  --color-dark-muted: #C2BAB0;
+
+  /* Typography */
+  --font-serif: "Palatino Linotype", "Book Antiqua", Palatino, "Iowan Old Style", Georgia, "Times New Roman", serif;
+  --font-sans: "Segoe UI", -apple-system, BlinkMacSystemFont, Roboto, "Helvetica Neue", Arial, sans-serif;
+  --font-mono: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+
+  /* Layout */
+  --container-max: 1180px;
+  --gutter: clamp(1.25rem, 4vw, 3rem);
+  --section-space: clamp(4rem, 8vw, 6.75rem);
+  --header-height: 4.5rem;
+  --radius: 2px;
+
+  /* Motion */
+  --ease-out: cubic-bezier(0.22, 1, 0.36, 1);
+  --transition-fast: 180ms var(--ease-out);
+  --transition-base: 300ms var(--ease-out);
+}
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+  -webkit-text-size-adjust: 100%;
+}
+
+body {
+  margin: 0;
+  font-family: var(--font-sans);
+  font-size: 1rem;
+  line-height: 1.68;
+  color: var(--color-ink);
+  background-color: var(--color-bg);
+  overflow-x: clip;
+  -webkit-font-smoothing: antialiased;
+  text-rendering: optimizeLegibility;
+}
+
+img,
+svg {
+  display: block;
+  max-width: 100%;
+  height: auto;
+}
+
+a {
+  color: inherit;
+  text-decoration: none;
+}
+
+button {
+  font: inherit;
+  color: inherit;
+  background: none;
+  border: none;
+  padding: 0;
+  cursor: pointer;
+}
+
+ul,
+figure,
+p,
+h1,
+h2,
+h3 {
+  margin: 0;
+}
+
+ul {
+  padding: 0;
+  list-style: none;
+}
+
+[hidden] {
+  display: none !important;
+}
+
+:focus-visible {
+  outline: 2px solid var(--color-accent);
+  outline-offset: 3px;
+}
+
+/* Skip Link */
+.skip-link {
+  position: fixed;
+  top: -4rem;
+  left: 1rem;
+  z-index: 200;
+  padding: 0.75rem 1.25rem;
+  background-color: var(--color-ink);
+  color: var(--color-dark-ink);
+  font-size: 0.875rem;
+  border-radius: var(--radius);
+  transition: top var(--transition-fast);
+}
+
+.skip-link:focus {
+  top: 1rem;
+}
+
+/* Container & Sections */
+.container {
+  width: 100%;
+  max-width: calc(var(--container-max) + var(--gutter) * 2);
+  margin-inline: auto;
+  padding-inline: var(--gutter);
+}
+
+.section {
+  padding-block: var(--section-space);
+  scroll-margin-top: calc(var(--header-height) + 0.5rem);
+}
+
+/* Shared Typography */
+.eyebrow {
+  font-size: 0.75rem;
+  font-weight: 600;
+  letter-spacing: 0.16em;
+  text-transform: uppercase;
+  color: var(--color-coffee);
+  margin-bottom: 0.9rem;
+}
+
+.section-title {
+  font-family: var(--font-serif);
+  font-weight: 400;
+  font-size: clamp(1.85rem, 3.5vw, 2.65rem);
+  line-height: 1.18;
+  letter-spacing: -0.015em;
+  color: var(--color-ink);
+}
+
+.section-note {
+  margin-top: 0.9rem;
+  max-width: 60ch;
+  font-size: 0.96875rem;
+  color: var(--color-ink-muted);
+}
+
+/* Buttons */
+.btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.65rem;
+  min-height: 3rem;
+  padding: 0.75rem 1.65rem;
+  font-size: 0.9rem;
+  font-weight: 500;
+  letter-spacing: 0.04em;
+  border-radius: var(--radius);
+  border: 1px solid transparent;
+  transition:
+    background-color var(--transition-fast),
+    border-color var(--transition-fast),
+    transform var(--transition-fast);
+}
+
+.btn-primary {
+  background-color: var(--color-coffee);
+  border-color: var(--color-coffee);
+  color: var(--color-dark-ink);
+}
+
+.btn-primary:hover {
+  background-color: var(--color-accent);
+  border-color: var(--color-accent);
+}
+
+.btn-icon {
+  flex-shrink: 0;
+  filter: invert(1) brightness(1.8);
+  transition: transform var(--transition-fast);
+}
+
+.btn-primary:hover .btn-icon {
+  transform: translateX(4px);
+}
+
+/* ==========================================================================
+   1. Navbar
+   ========================================================================== */
+.site-header {
+  position: sticky;
+  top: 0;
+  z-index: 100;
+  background-color: rgba(247, 245, 240, 0.94);
+  backdrop-filter: blur(10px);
+  -webkit-backdrop-filter: blur(10px);
+  border-bottom: 1px solid var(--color-border);
+  transition: border-color var(--transition-base), background-color var(--transition-base);
+}
+
+.site-header.is-scrolled {
+  background-color: rgba(247, 245, 240, 0.98);
+  border-bottom-color: var(--color-border-strong);
+}
+
+.header-inner {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  min-height: var(--header-height);
+  gap: 1.5rem;
+}
+
+.brand {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.7rem;
+}
+
+.brand-mark {
+  width: 28px;
+  height: 28px;
+  flex-shrink: 0;
+}
+
+.brand-name {
+  font-family: var(--font-serif);
+  font-size: 1.25rem;
+  letter-spacing: 0.22em;
+  color: var(--color-ink);
+}
+
+.desktop-nav {
+  display: none;
+}
+
+.nav-list {
+  display: flex;
+  align-items: center;
+  gap: 2.25rem;
+}
+
+.nav-link {
+  position: relative;
+  font-size: 0.9rem;
+  letter-spacing: 0.03em;
+  color: var(--color-ink-muted);
+  padding-block: 0.45rem;
+  transition: color var(--transition-fast);
+}
+
+.nav-link::after {
+  content: "";
+  position: absolute;
+  left: 0;
+  bottom: 0;
+  width: 100%;
+  height: 1.5px;
+  background-color: var(--color-accent);
+  transform: scaleX(0);
+  transform-origin: left;
+  transition: transform var(--transition-fast);
+}
+
+.nav-link:hover,
+.nav-link.is-active {
+  color: var(--color-ink);
+}
+
+.nav-link:hover::after,
+.nav-link.is-active::after {
+  transform: scaleX(1);
+}
+
+.menu-toggle {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 2.75rem;
+  height: 2.75rem;
+  border: 1px solid var(--color-border-strong);
+  border-radius: var(--radius);
+  transition: border-color var(--transition-fast), background-color var(--transition-fast);
+}
+
+.menu-toggle:hover {
+  border-color: var(--color-ink);
+  background-color: var(--color-surface);
+}
+
+.menu-toggle .icon-close {
+  display: none;
+}
+
+.menu-toggle[aria-expanded="true"] .icon-menu {
+  display: none;
+}
+
+.menu-toggle[aria-expanded="true"] .icon-close {
+  display: block;
+}
+
+.mobile-nav {
+  border-top: 1px solid var(--color-border);
+  background-color: var(--color-bg);
+}
+
+.mobile-nav-inner {
+  padding-block: 0.75rem 1.5rem;
+}
+
+.mobile-nav-link {
+  display: block;
+  padding-block: 0.95rem;
+  font-family: var(--font-serif);
+  font-size: 1.25rem;
+  color: var(--color-ink);
+  border-bottom: 1px solid var(--color-border);
+  transition: color var(--transition-fast), padding-left var(--transition-fast);
+}
+
+.mobile-nav-link:hover {
+  color: var(--color-accent);
+  padding-left: 0.35rem;
+}
+
+/* ==========================================================================
+   2. Hero Section
+   ========================================================================== */
+.hero {
+  padding-block: clamp(2.5rem, 6vw, 4.75rem) clamp(3.5rem, 7vw, 5.75rem);
+  border-bottom: 1px solid var(--color-border);
+  scroll-margin-top: var(--header-height);
+}
+
+.hero-layout {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: clamp(2rem, 5vw, 3.75rem);
+  align-items: center;
+}
+
+.hero-title {
+  font-family: var(--font-serif);
+  font-weight: 400;
+  font-size: clamp(2.25rem, 5.4vw, 3.85rem);
+  line-height: 1.1;
+  letter-spacing: -0.02em;
+  color: var(--color-ink);
+  max-width: 16ch;
+}
+
+.hero-title em {
+  font-style: italic;
+  color: var(--color-accent);
+}
+
+.hero-subtitle {
+  margin-top: 1.25rem;
+  max-width: 48ch;
+  font-size: clamp(1rem, 1.3vw, 1.125rem);
+  color: var(--color-ink-muted);
+}
+
+.hero-actions {
+  margin-top: 1.9rem;
+}
+
+.hero-media {
+  width: 100%;
+}
+
+.hero-frame {
+  overflow: hidden;
+  aspect-ratio: 16 / 10;
+  background-color: var(--color-surface);
+  border: 1px solid var(--color-border);
+}
+
+.hero-frame img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.media-caption {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  gap: 0.4rem 1rem;
+  margin-top: 0.7rem;
+  padding-top: 0.55rem;
+  border-top: 1px solid var(--color-border);
+  font-family: var(--font-mono);
+  font-size: 0.72rem;
+  letter-spacing: 0.06em;
+  color: var(--color-ink-subtle);
+}
+
+/* ==========================================================================
+   3. Featured Products
+   ========================================================================== */
+.section-products {
+  border-bottom: 1px solid var(--color-border);
+}
+
+.section-header {
+  max-width: 680px;
+}
+
+.product-grid {
+  margin-top: clamp(2rem, 4vw, 3.25rem);
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 2rem 1.75rem;
+}
+
+.product-card {
+  display: flex;
+  flex-direction: column;
+  background-color: var(--color-card);
+  border: 1px solid var(--color-border);
+  transition: border-color var(--transition-base), transform var(--transition-base);
+}
+
+.product-card:hover {
+  border-color: var(--color-coffee);
+  transform: translateY(-2px);
+}
+
+.product-media {
+  overflow: hidden;
+  aspect-ratio: 1 / 1;
+  background-color: var(--color-surface);
+  border-bottom: 1px solid var(--color-border);
+}
+
+.product-media img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transition: transform 520ms var(--ease-out);
+}
+
+.product-card:hover .product-media img {
+  transform: scale(1.025);
+}
+
+.product-body {
+  display: flex;
+  flex-direction: column;
+  flex: 1;
+  padding: 1.35rem 1.4rem 1.55rem;
+}
+
+.product-category {
+  font-size: 0.72rem;
+  font-weight: 600;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  color: var(--color-accent);
+  margin-bottom: 0.5rem;
+}
+
+.product-title {
+  font-family: var(--font-serif);
+  font-weight: 400;
+  font-size: 1.35rem;
+  line-height: 1.28;
+  color: var(--color-ink);
+}
+
+.product-desc {
+  margin-top: 0.6rem;
+  font-size: 0.90625rem;
+  color: var(--color-ink-muted);
+  line-height: 1.62;
+}
+
+/* ==========================================================================
+   4. About KARARAS'S Chaska
+   ========================================================================== */
+.section-about {
+  background-color: var(--color-surface);
+}
+
+.about-grid {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: clamp(2rem, 5vw, 4.5rem);
+  align-items: start;
+}
+
+.about-tags {
+  margin-top: 1.5rem;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+}
+
+.about-tags li {
+  padding: 0.35rem 0.75rem;
+  font-size: 0.78125rem;
+  letter-spacing: 0.04em;
+  color: var(--color-coffee);
+  background-color: var(--color-bg);
+  border: 1px solid var(--color-border-strong);
+  border-radius: var(--radius);
+}
+
+.about-lead {
+  font-family: var(--font-serif);
+  font-size: clamp(1.2rem, 2vw, 1.45rem);
+  line-height: 1.5;
+  color: var(--color-ink);
+}
+
+.about-body {
+  margin-top: 1.15rem;
+  font-size: 1rem;
+  color: var(--color-ink-muted);
+  max-width: 58ch;
+}
+
+.about-channel {
+  margin-top: 1.75rem;
+  padding-top: 1.15rem;
+  border-top: 1px solid var(--color-border-strong);
+  font-family: var(--font-mono);
+  font-size: 0.78125rem;
+  letter-spacing: 0.08em;
+  color: var(--color-coffee);
+}
+
+/* ==========================================================================
+   5. Footer
+   ========================================================================== */
+.site-footer {
+  background-color: var(--color-ink);
+  color: var(--color-dark-ink);
+  padding-block: clamp(3rem, 6vw, 4.5rem) 2rem;
+}
+
+.footer-top {
+  display: flex;
+  flex-direction: column;
+  gap: 2rem;
+  padding-bottom: 2.25rem;
+  border-bottom: 1px solid rgba(247, 245, 240, 0.14);
+}
+
+.footer-wordmark {
+  font-family: var(--font-serif);
+  font-size: 1.45rem;
+  letter-spacing: 0.1em;
+  color: var(--color-dark-ink);
+}
+
+.footer-tagline {
+  margin-top: 0.55rem;
+  font-size: 0.9375rem;
+  color: var(--color-dark-muted);
+}
+
+.footer-channel {
+  margin-top: 0.75rem;
+  font-family: var(--font-mono);
+  font-size: 0.78125rem;
+  letter-spacing: 0.06em;
+  color: #D79A7E;
+}
+
+.footer-nav-list {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.75rem 2rem;
+}
+
+.footer-nav-list a {
+  display: inline-block;
+  padding-block: 0.35rem;
+  font-size: 0.90625rem;
+  color: var(--color-dark-muted);
+  transition: color var(--transition-fast);
+}
+
+.footer-nav-list a:hover {
+  color: var(--color-dark-ink);
+}
+
+.footer-bottom {
+  padding-top: 1.5rem;
+  display: flex;
+  flex-direction: column;
+  gap: 0.75rem;
+  font-size: 0.8125rem;
+  color: var(--color-dark-muted);
+}
+
+.back-to-top {
+  color: var(--color-dark-ink);
+  font-weight: 500;
+  transition: color var(--transition-fast);
+}
+
+.back-to-top:hover {
+  color: #D79A7E;
+}
+
+/* ==========================================================================
+   6. Minimal Scroll Reveal (Progressive Enhancement)
+   ========================================================================== */
+.js-ready .reveal {
+  opacity: 0;
+  transform: translateY(12px);
+  transition: opacity 520ms var(--ease-out), transform 520ms var(--ease-out);
+}
+
+.js-ready .reveal.is-visible {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+
+  .js-ready .reveal {
+    opacity: 1;
+    transform: none;
+    transition: none;
+  }
+
+  *,
+  *::before,
+  *::after {
+    transition-duration: 0.01ms !important;
+  }
+}
+
+/* ==========================================================================
+   7. Responsive Breakpoints (Mobile-First)
+   ========================================================================== */
+@media (min-width: 640px) {
+  .product-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .footer-bottom {
+    flex-direction: row;
+    align-items: center;
+    justify-content: space-between;
+  }
+}
+
+@media (min-width: 768px) {
+  .desktop-nav {
+    display: block;
+  }
+
+  .menu-toggle,
+  .mobile-nav {
+    display: none;
+  }
+
+  .about-grid {
+    grid-template-columns: 0.9fr 1.1fr;
+  }
+
+  .footer-top {
+    flex-direction: row;
+    align-items: flex-end;
+    justify-content: space-between;
+  }
+}
+
+@media (min-width: 1024px) {
+  .hero-layout {
+    grid-template-columns: 0.92fr 1.08fr;
+  }
+
+  .product-grid {
+    grid-template-columns: repeat(3, 1fr);
+  }
+}

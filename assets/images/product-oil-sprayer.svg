@@ -1,0 +1,67 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 800" width="800" height="800" role="img" aria-label="Ilustrasi Kitchen Oil Sprayer botol minyak semprot kaca 210 ml">
+  <defs>
+    <linearGradient id="bg5" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#F7F5F0"/>
+      <stop offset="100%" stop-color="#E7E1D6"/>
+    </linearGradient>
+    <linearGradient id="oliveOil" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#DFBC5E"/>
+      <stop offset="55%" stop-color="#C89E3C"/>
+      <stop offset="100%" stop-color="#9A7524"/>
+    </linearGradient>
+    <linearGradient id="glassBottle" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#FFFFFF" stop-opacity="0.72"/>
+      <stop offset="28%" stop-color="#FAF8F4" stop-opacity="0.18"/>
+      <stop offset="76%" stop-color="#EAE4DA" stop-opacity="0.14"/>
+      <stop offset="100%" stop-color="#FFFFFF" stop-opacity="0.58"/>
+    </linearGradient>
+    <linearGradient id="nozzleDark" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#1E1C1A"/>
+      <stop offset="45%" stop-color="#3C3935"/>
+      <stop offset="100%" stop-color="#171614"/>
+    </linearGradient>
+  </defs>
+
+  <rect width="800" height="800" fill="url(#bg5)"/>
+  <rect x="0" y="622" width="800" height="178" fill="#E3DCD0"/>
+  <line x1="0" y1="622" x2="800" y2="622" stroke="#CFC7BA" stroke-width="1.5"/>
+  <ellipse cx="400" cy="648" rx="116" ry="15" fill="#171614" fill-opacity="0.14"/>
+
+  <g stroke="#1E1C1A" stroke-width="2" stroke-linejoin="round" stroke-linecap="round">
+    <!-- Ergonomic spray trigger head -->
+    <path d="M352 178 C352 154 374 142 406 142 H470 C490 142 504 156 504 174 V224 C504 238 492 246 476 246 H448 V276 H352 Z" fill="url(#nozzleDark)"/>
+    <!-- Front atomizing mist nozzle tip -->
+    <rect x="330" y="168" width="22" height="24" rx="3" fill="#B9B4AC"/>
+    <circle cx="330" cy="180" r="3" fill="#171614" stroke="none"/>
+    <!-- Curved trigger lever -->
+    <path d="M466 242 C486 274 492 318 478 354 C472 366 456 362 458 346 C468 314 462 280 446 250 Z" fill="#2E2B28"/>
+    <!-- Neck collar -->
+    <rect x="342" y="274" width="116" height="32" rx="4" fill="#23201E"/>
+    <line x1="344" y1="290" x2="456" y2="290" stroke="#8F4A2D" stroke-width="2.5"/>
+
+    <!-- Clear 210 ml glass bottle outer body -->
+    <path d="M348 306 H452 L486 382 V616 C486 634 470 644 446 644 H354 C330 644 314 634 314 616 V382 Z" fill="url(#glassBottle)"/>
+
+    <!-- Internal straw dip tube -->
+    <line x1="400" y1="308" x2="394" y2="626" stroke="#FFFFFF" stroke-opacity="0.58" stroke-width="6"/>
+
+    <!-- Golden olive oil fill inside bottle -->
+    <path d="M324 416 H476 V612 C476 626 464 634 444 634 H356 C336 634 324 626 324 612 Z" fill="url(#oliveOil)" stroke="none"/>
+    <ellipse cx="400" cy="416" rx="76" ry="8" fill="#EBD07C" stroke="none"/>
+
+    <!-- Thick glass base refraction -->
+    <path d="M320 618 C340 634 460 634 480 618 V624 C474 638 456 644 446 644 H354 C344 644 326 638 320 624 Z" fill="#FFFFFF" fill-opacity="0.5" stroke="none"/>
+
+    <!-- Subtle volume graduation ticks -->
+    <g stroke="#5C4033" stroke-opacity="0.55" stroke-width="1.6">
+      <line x1="448" y1="450" x2="466" y2="450"/>
+      <line x1="454" y1="490" x2="466" y2="490"/>
+      <line x1="448" y1="530" x2="466" y2="530"/>
+      <line x1="454" y1="570" x2="466" y2="570"/>
+    </g>
+
+    <!-- Vertical glass highlights -->
+    <path d="M336 392 V604" stroke="#FFFFFF" stroke-opacity="0.65" stroke-width="9" stroke-linecap="round"/>
+    <path d="M466 394 V598" stroke="#FFFFFF" stroke-opacity="0.32" stroke-width="4" stroke-linecap="round"/>
+  </g>
+</svg>

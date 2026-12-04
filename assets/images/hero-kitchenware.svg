@@ -1,0 +1,156 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 750" width="1200" height="750" role="img" aria-label="Ilustrasi suasana meja dapur modern dengan mesin espresso, teko leher angsa, server kopi kaca, cangkir teh, dan tumbler">
+  <defs>
+    <linearGradient id="wallBg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#F7F5F0"/>
+      <stop offset="65%" stop-color="#EFECE5"/>
+      <stop offset="100%" stop-color="#E4DDD2"/>
+    </linearGradient>
+    <linearGradient id="sunBeam" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#FFFFFF" stop-opacity="0.55"/>
+      <stop offset="100%" stop-color="#F7F5F0" stop-opacity="0"/>
+    </linearGradient>
+    <linearGradient id="counterTop" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#DDD5C9"/>
+      <stop offset="100%" stop-color="#CBC1B2"/>
+    </linearGradient>
+    <linearGradient id="steelBody" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#B9B5AE"/>
+      <stop offset="28%" stop-color="#E7E4DE"/>
+      <stop offset="56%" stop-color="#CFCBC3"/>
+      <stop offset="85%" stop-color="#F1EFEA"/>
+      <stop offset="100%" stop-color="#A6A199"/>
+    </linearGradient>
+    <linearGradient id="darkSteel" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#1E1C1A"/>
+      <stop offset="35%" stop-color="#383430"/>
+      <stop offset="70%" stop-color="#22201E"/>
+      <stop offset="100%" stop-color="#141311"/>
+    </linearGradient>
+    <linearGradient id="woodTone" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#765341"/>
+      <stop offset="55%" stop-color="#5C4033"/>
+      <stop offset="100%" stop-color="#432D23"/>
+    </linearGradient>
+    <linearGradient id="glassShine" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#FFFFFF" stop-opacity="0.6"/>
+      <stop offset="28%" stop-color="#F7F5F0" stop-opacity="0.16"/>
+      <stop offset="78%" stop-color="#EFECE5" stop-opacity="0.1"/>
+      <stop offset="100%" stop-color="#FFFFFF" stop-opacity="0.52"/>
+    </linearGradient>
+    <linearGradient id="coffeeFill" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#7A4B34"/>
+      <stop offset="100%" stop-color="#3B2318"/>
+    </linearGradient>
+  </defs>
+
+  <!-- Studio architectural wall -->
+  <rect width="1200" height="750" fill="url(#wallBg)"/>
+  <polygon points="0,0 640,0 320,565 0,565" fill="url(#sunBeam)"/>
+  <rect x="820" y="95" width="380" height="470" fill="#E6DFD4" fill-opacity="0.5"/>
+  <!-- Minimal wall shelf -->
+  <rect x="760" y="198" width="360" height="16" fill="url(#woodTone)"/>
+  <polygon points="760,214 1120,214 1120,224 772,224" fill="#171614" fill-opacity="0.08"/>
+  <!-- Small ceramic vessels on shelf -->
+  <rect x="820" y="138" width="54" height="60" rx="4" fill="#F4F0E8" stroke="#171614" stroke-opacity="0.22" stroke-width="1.2"/>
+  <rect x="890" y="114" width="66" height="84" rx="5" fill="#8F4A2D" fill-opacity="0.88" stroke="#171614" stroke-opacity="0.22" stroke-width="1.2"/>
+  <rect x="974" y="152" width="44" height="46" rx="4" fill="#D5CCB9" stroke="#171614" stroke-opacity="0.22" stroke-width="1.2"/>
+
+  <!-- Honed stone countertop & oak apron -->
+  <rect x="0" y="548" width="1200" height="44" fill="url(#counterTop)"/>
+  <line x1="0" y1="548" x2="1200" y2="548" stroke="#B4AA9A" stroke-width="1.5"/>
+  <rect x="0" y="592" width="1200" height="158" fill="#E6E0D6"/>
+  <line x1="0" y1="592" x2="1200" y2="592" stroke="#171614" stroke-opacity="0.12" stroke-width="1.5"/>
+
+  <!-- Soft ground contact shadows -->
+  <ellipse cx="268" cy="568" rx="164" ry="15" fill="#171614" fill-opacity="0.14"/>
+  <ellipse cx="566" cy="570" rx="108" ry="13" fill="#171614" fill-opacity="0.12"/>
+  <ellipse cx="776" cy="570" rx="84" ry="12" fill="#171614" fill-opacity="0.12"/>
+  <ellipse cx="944" cy="572" rx="64" ry="10" fill="#171614" fill-opacity="0.1"/>
+  <ellipse cx="1062" cy="568" rx="50" ry="11" fill="#171614" fill-opacity="0.13"/>
+
+  <!-- 1. ESPRESSO COFFEE MAKER (Left Hero Focal) -->
+  <g stroke="#221F1C" stroke-width="1.5" stroke-linejoin="round">
+    <!-- Rear transparent 1.6L water reservoir -->
+    <rect x="132" y="210" width="54" height="288" rx="4" fill="#EAE6DE" fill-opacity="0.72"/>
+    <rect x="136" y="274" width="46" height="218" fill="#D4DADF" fill-opacity="0.38" stroke="none"/>
+    <!-- Main brushed stainless tower -->
+    <rect x="174" y="186" width="186" height="354" rx="5" fill="url(#steelBody)"/>
+    <!-- Top cup warmer rail -->
+    <rect x="178" y="176" width="178" height="12" rx="2" fill="#2A2724"/>
+    <!-- Upper head overhang & control bar -->
+    <rect x="184" y="198" width="214" height="84" rx="4" fill="url(#steelBody)"/>
+    <rect x="196" y="210" width="190" height="32" rx="2" fill="#23201E"/>
+    <!-- Minimal indicator buttons -->
+    <circle cx="224" cy="226" r="5" fill="#F7F5F0" stroke="none"/>
+    <circle cx="250" cy="226" r="5" fill="#8F4A2D" stroke="none"/>
+    <circle cx="276" cy="226" r="5" fill="#F7F5F0" stroke="none"/>
+    <!-- Pressure gauge dial -->
+    <circle cx="348" cy="242" r="24" fill="#F7F5F0" stroke="#221F1C" stroke-width="2"/>
+    <circle cx="348" cy="242" r="19" fill="none" stroke="#B7AEA0" stroke-width="1"/>
+    <path d="M335 248 A15 15 0 1 1 361 248" fill="none" stroke="#8F4A2D" stroke-width="2.2"/>
+    <line x1="348" y1="242" x2="357" y2="231" stroke="#171614" stroke-width="1.8"/>
+    <circle cx="348" cy="242" r="2.5" fill="#171614"/>
+    <!-- Grouphead & 51mm Portafilter -->
+    <rect x="242" y="282" width="76" height="24" rx="2" fill="#322F2C"/>
+    <rect x="248" y="306" width="64" height="30" rx="3" fill="url(#steelBody)"/>
+    <path d="M274 336 V350 M286 336 V350" stroke="#221F1C" stroke-width="2"/>
+    <!-- Portafilter ergonomic handle extending right -->
+    <path d="M312 316 L418 328 C426 329 426 341 417 342 L312 332 Z" fill="url(#darkSteel)"/>
+    <!-- Steam wand -->
+    <path d="M368 282 L386 382 L380 412" fill="none" stroke="#B9B4AC" stroke-width="6" stroke-linecap="round"/>
+    <path d="M368 282 L386 382 L380 412" fill="none" stroke="#221F1C" stroke-width="1.2" stroke-linecap="round"/>
+    <!-- Drip tray base -->
+    <rect x="166" y="514" width="238" height="48" rx="3" fill="#23201E"/>
+    <rect x="174" y="506" width="222" height="10" rx="1" fill="url(#steelBody)"/>
+    <!-- Espresso cup on drip tray -->
+    <path d="M254 452 H306 L300 504 H260 Z" fill="#F7F5F0"/>
+    <path d="M304 464 C320 464 320 488 302 488" fill="none" stroke="#221F1C" stroke-width="2.5"/>
+  </g>
+
+  <!-- 2. GOOSENECK DRIP KETTLE (Center-Left) -->
+  <g stroke="#221F1C" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round">
+    <!-- Slender swan-neck spout -->
+    <path d="M518 526 C474 520 466 446 446 392 C442 380 434 374 424 374 C432 382 436 392 440 404 C456 462 466 536 516 544 Z" fill="url(#darkSteel)"/>
+    <!-- Matte stainless tapered body -->
+    <path d="M524 396 H616 L632 554 C632 560 626 564 618 564 H522 C514 564 508 560 508 554 Z" fill="url(#darkSteel)"/>
+    <!-- Vertical brushed highlight -->
+    <path d="M540 404 L532 554" stroke="#FFFFFF" stroke-opacity="0.16" stroke-width="8"/>
+    <!-- Lid & wooden finial -->
+    <path d="M526 396 C532 376 608 376 614 396 Z" fill="#322E2B"/>
+    <rect x="560" y="362" width="20" height="18" rx="4" fill="url(#woodTone)"/>
+    <!-- Wooden ergonomic handle -->
+    <path d="M618 414 C658 414 666 456 660 518 C659 528 648 532 642 522 C646 468 640 432 618 430 Z" fill="url(#woodTone)"/>
+  </g>
+
+  <!-- 3. CHEMEX COFFEE SERVER (Center-Right) -->
+  <g stroke="#2D2926" stroke-width="1.4" stroke-linejoin="round">
+    <!-- Hourglass borosilicate silhouette -->
+    <path d="M726 320 L762 422 C730 456 710 504 714 550 C716 560 726 566 742 566 H810 C826 566 836 560 838 550 C842 504 822 456 790 422 L826 320 Z" fill="url(#glassShine)"/>
+    <!-- Brewed amber coffee inside base -->
+    <path d="M723 494 H829 C837 516 838 536 836 550 C834 558 824 564 810 564 H742 C728 564 718 558 716 550 C714 536 715 516 723 494 Z" fill="url(#coffeeFill)" stroke="none"/>
+    <ellipse cx="776" cy="494" rx="53" ry="6" fill="#8C593F" stroke="none"/>
+    <!-- Wooden collar cinched with terracotta leather tie -->
+    <path d="M750 398 H802 L808 450 H744 Z" fill="url(#woodTone)"/>
+    <line x1="747" y1="424" x2="805" y2="424" stroke="#8F4A2D" stroke-width="4.5"/>
+    <circle cx="776" cy="424" r="6" fill="#C79A7B" stroke="#432D23" stroke-width="1.2"/>
+    <!-- Glass highlights -->
+    <path d="M740 338 L762 396" stroke="#FFFFFF" stroke-opacity="0.7" stroke-width="3" stroke-linecap="round"/>
+    <path d="M736 468 C726 492 724 522 728 544" fill="none" stroke="#FFFFFF" stroke-opacity="0.45" stroke-width="3.5" stroke-linecap="round"/>
+  </g>
+
+  <!-- 4. CERAMIC CUP & SAUCER (Right Foreground) -->
+  <g stroke="#2B2723" stroke-width="1.4" stroke-linejoin="round">
+    <ellipse cx="944" cy="560" rx="54" ry="8" fill="#EFECE5"/>
+    <path d="M908 504 H980 L970 554 C968 559 962 562 944 562 C926 562 920 559 918 554 Z" fill="#FAF8F4"/>
+    <path d="M978 514 C996 514 996 542 973 542" fill="none" stroke="#2B2723" stroke-width="2.4"/>
+    <line x1="909" y1="510" x2="979" y2="510" stroke="#8F4A2D" stroke-width="2"/>
+  </g>
+
+  <!-- 5. INSULATED STAINLESS TUMBLER (Far Right) -->
+  <g stroke="#221F1C" stroke-width="1.5" stroke-linejoin="round">
+    <rect x="1028" y="370" width="68" height="194" rx="10" fill="url(#steelBody)"/>
+    <rect x="1028" y="362" width="68" height="22" rx="5" fill="#23201E"/>
+    <rect x="1028" y="384" width="68" height="10" fill="#5C4033"/>
+    <rect x="1044" y="398" width="10" height="156" fill="#FFFFFF" fill-opacity="0.35" stroke="none"/>
+  </g>
+</svg>
